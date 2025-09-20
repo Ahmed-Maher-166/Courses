@@ -1,0 +1,2603 @@
+{
+	"info": {
+		"_postman_id": "a613ecd4-b86a-408f-8e42-39781a356410",
+		"name": "student_tech",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "33122875",
+		"_collection_link": "https://solar-flare-140634.postman.co/workspace/My-Workspace~022195b2-0b21-4b9c-8926-c6a1d858cb8c/collection/33122875-a613ecd4-b86a-408f-8e42-39781a356410?action=share&source=collection_link&creator=33122875"
+	},
+	"item": [
+		{
+			"name": "auth",
+			"item": [
+				{
+					"name": "register student",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"mohaabdallah2002287@gmail.com\",\r\n    \"password\": \"zxcvbnm1\",\r\n    \"name\": \"mohamed\",\r\n    \"whatsappNumber\": \"01014775843\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://student-s-and-techer.vercel.app/auth/register/student",
+							"protocol": "https",
+							"host": [
+								"student-s-and-techer",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"auth",
+								"register",
+								"student"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "New Request",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"email\": \"mohaabdallah2002287@gmail.com\",\r\n    \"password\": \"zxcvbnm1\",\r\n    \"name\": \"mohamed\",\r\n    \"whatsappNumber\": \"01014775843\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "https://student-s-and-techer.vercel.app/auth/register/student",
+									"protocol": "https",
+									"host": [
+										"student-s-and-techer",
+										"vercel",
+										"app"
+									],
+									"path": [
+										"auth",
+										"register",
+										"student"
+									]
+								}
+							},
+							"status": "Created",
+							"code": 201,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Access-Control-Allow-Credentials",
+									"value": "true"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "public, max-age=0, must-revalidate"
+								},
+								{
+									"key": "Content-Length",
+									"value": "308"
+								},
+								{
+									"key": "Content-Security-Policy",
+									"value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Cross-Origin-Opener-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Cross-Origin-Resource-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Date",
+									"value": "Sat, 06 Sep 2025 12:37:00 GMT"
+								},
+								{
+									"key": "Etag",
+									"value": "W/\"134-RK0pa0MsjZpm/LysHrhRBPYUwGk\""
+								},
+								{
+									"key": "Origin-Agent-Cluster",
+									"value": "?1"
+								},
+								{
+									"key": "Referrer-Policy",
+									"value": "no-referrer"
+								},
+								{
+									"key": "Server",
+									"value": "Vercel"
+								},
+								{
+									"key": "Strict-Transport-Security",
+									"value": "max-age=31536000; includeSubDomains"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								},
+								{
+									"key": "X-Content-Type-Options",
+									"value": "nosniff"
+								},
+								{
+									"key": "X-Dns-Prefetch-Control",
+									"value": "off"
+								},
+								{
+									"key": "X-Download-Options",
+									"value": "noopen"
+								},
+								{
+									"key": "X-Frame-Options",
+									"value": "SAMEORIGIN"
+								},
+								{
+									"key": "X-Permitted-Cross-Domain-Policies",
+									"value": "none"
+								},
+								{
+									"key": "X-Vercel-Cache",
+									"value": "MISS"
+								},
+								{
+									"key": "X-Vercel-Id",
+									"value": "fra1::iad1::wjlww-1757162215002-334379ce3df4"
+								},
+								{
+									"key": "X-Xss-Protection",
+									"value": "0"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": 1,\n    \"email\": \"mohaabdallah2002287@gmail.com\",\n    \"password\": \"$2b$10$4TT34859zn7dzn1wfJqf.egcu2hTgyb.xWTI8mvRtIFka7zUVzMPG\",\n    \"name\": \"mohamed\",\n    \"role\": \"student\",\n    \"whatsappNumber\": \"01014775843\",\n    \"isAccountActive\": false,\n    \"isVerified\": false,\n    \"createdAt\": \"2025-09-06T12:36:59.506Z\",\n    \"updatedAt\": \"2025-09-06T12:36:59.506Z\"\n}"
+						}
+					]
+				},
+				{
+					"name": "register teacher",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"mohaabdallah2002287@gmail.com\",\r\n    \"password\": \"zxcvbnm1\",\r\n    \"name\": \"mohamed\",\r\n    \"whatsappNumber\": \"01014775843\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://student-s-and-techer.vercel.app/auth/register/teacher",
+							"protocol": "https",
+							"host": [
+								"student-s-and-techer",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"auth",
+								"register",
+								"teacher"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "New Request",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"email\": \"mohaabdallah2002287@gmail.com\",\r\n    \"password\": \"zxcvbnm1\",\r\n    \"name\": \"mohamed\",\r\n    \"whatsappNumber\": \"01014775843\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "https://student-s-and-techer.vercel.app/auth/register/teacher",
+									"protocol": "https",
+									"host": [
+										"student-s-and-techer",
+										"vercel",
+										"app"
+									],
+									"path": [
+										"auth",
+										"register",
+										"teacher"
+									]
+								}
+							},
+							"status": "Created",
+							"code": 201,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Content-Security-Policy",
+									"value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+								},
+								{
+									"key": "Cross-Origin-Opener-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Cross-Origin-Resource-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Origin-Agent-Cluster",
+									"value": "?1"
+								},
+								{
+									"key": "Referrer-Policy",
+									"value": "no-referrer"
+								},
+								{
+									"key": "Strict-Transport-Security",
+									"value": "max-age=31536000; includeSubDomains"
+								},
+								{
+									"key": "X-Content-Type-Options",
+									"value": "nosniff"
+								},
+								{
+									"key": "X-DNS-Prefetch-Control",
+									"value": "off"
+								},
+								{
+									"key": "X-Download-Options",
+									"value": "noopen"
+								},
+								{
+									"key": "X-Frame-Options",
+									"value": "SAMEORIGIN"
+								},
+								{
+									"key": "X-Permitted-Cross-Domain-Policies",
+									"value": "none"
+								},
+								{
+									"key": "X-XSS-Protection",
+									"value": "0"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Content-Length",
+									"value": "345"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"159-Hj1phQwnxcQCJ3djhKpM2eqqlww\""
+								},
+								{
+									"key": "Date",
+									"value": "Sat, 06 Sep 2025 14:45:00 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": \"6acdea86-f6ec-44f9-93b1-7e8f7c47f419\",\n    \"email\": \"mohaabdallah2002287@gmail.com\",\n    \"password\": \"$2b$10$GFphE20T3hXkTxiEV737SetxmXrpzHGnwZf/3xdASbqudYmE9TzNW\",\n    \"name\": \"mohamed\",\n    \"role\": \"teacher\",\n    \"whatsappNumber\": \"01014775843\",\n    \"isAccountActive\": false,\n    \"isVerified\": false,\n    \"createdAt\": \"2025-09-06T21:44:55.982Z\",\n    \"updatedAt\": \"2025-09-06T21:44:55.982Z\"\n}"
+						}
+					]
+				},
+				{
+					"name": "verfiy email",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://student-s-and-techer.vercel.app/auth/verify-email/d8e7e396-0736-4982-baec-f009d57315fe",
+							"protocol": "https",
+							"host": [
+								"student-s-and-techer",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"auth",
+								"verify-email",
+								"d8e7e396-0736-4982-baec-f009d57315fe"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "New Request",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "https://student-s-and-techer.vercel.app/auth/verify-email/d8e7e396-0736-4982-baec-f009d57315fe",
+									"protocol": "https",
+									"host": [
+										"student-s-and-techer",
+										"vercel",
+										"app"
+									],
+									"path": [
+										"auth",
+										"verify-email",
+										"d8e7e396-0736-4982-baec-f009d57315fe"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Access-Control-Allow-Credentials",
+									"value": "true"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "public, max-age=0, must-revalidate"
+								},
+								{
+									"key": "Content-Length",
+									"value": "4"
+								},
+								{
+									"key": "Content-Security-Policy",
+									"value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+								},
+								{
+									"key": "Content-Type",
+									"value": "text/html; charset=utf-8"
+								},
+								{
+									"key": "Cross-Origin-Opener-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Cross-Origin-Resource-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Date",
+									"value": "Sat, 06 Sep 2025 12:51:59 GMT"
+								},
+								{
+									"key": "Etag",
+									"value": "W/\"4-X/5TO4MPCKAyY0ipFgr6/IraRNs\""
+								},
+								{
+									"key": "Origin-Agent-Cluster",
+									"value": "?1"
+								},
+								{
+									"key": "Referrer-Policy",
+									"value": "no-referrer"
+								},
+								{
+									"key": "Server",
+									"value": "Vercel"
+								},
+								{
+									"key": "Strict-Transport-Security",
+									"value": "max-age=31536000; includeSubDomains"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								},
+								{
+									"key": "X-Content-Type-Options",
+									"value": "nosniff"
+								},
+								{
+									"key": "X-Dns-Prefetch-Control",
+									"value": "off"
+								},
+								{
+									"key": "X-Download-Options",
+									"value": "noopen"
+								},
+								{
+									"key": "X-Frame-Options",
+									"value": "SAMEORIGIN"
+								},
+								{
+									"key": "X-Permitted-Cross-Domain-Policies",
+									"value": "none"
+								},
+								{
+									"key": "X-Vercel-Cache",
+									"value": "BYPASS"
+								},
+								{
+									"key": "X-Vercel-Id",
+									"value": "fra1::iad1::vvb72-1757163117334-00dbbdba6668"
+								},
+								{
+									"key": "X-Xss-Protection",
+									"value": "0"
+								}
+							],
+							"cookie": [],
+							"body": "true"
+						}
+					]
+				},
+				{
+					"name": "Login",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"const responseData = pm.response.json();\r",
+									"pm.environment.set(\"Authorization\", responseData.access_token );"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"mohaabdallah2002287@gmail.com\",\r\n    \"password\": \"zxcvbnm1\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://student-s-and-techer.vercel.app/auth/login",
+							"protocol": "https",
+							"host": [
+								"student-s-and-techer",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"auth",
+								"login"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "New Request",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"email\": \"mohaabdallah2002287@gmail.com\",\r\n    \"password\": \"zxcvbnm1\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "https://student-s-and-techer.vercel.app/auth/login",
+									"protocol": "https",
+									"host": [
+										"student-s-and-techer",
+										"vercel",
+										"app"
+									],
+									"path": [
+										"auth",
+										"login"
+									]
+								}
+							},
+							"status": "Created",
+							"code": 201,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Access-Control-Allow-Credentials",
+									"value": "true"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "public, max-age=0, must-revalidate"
+								},
+								{
+									"key": "Content-Length",
+									"value": "287"
+								},
+								{
+									"key": "Content-Security-Policy",
+									"value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Cross-Origin-Opener-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Cross-Origin-Resource-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Date",
+									"value": "Sat, 06 Sep 2025 17:05:59 GMT"
+								},
+								{
+									"key": "Etag",
+									"value": "W/\"11f-NtkITO23zRPhFxOSITePeb+JrTc\""
+								},
+								{
+									"key": "Origin-Agent-Cluster",
+									"value": "?1"
+								},
+								{
+									"key": "Referrer-Policy",
+									"value": "no-referrer"
+								},
+								{
+									"key": "Server",
+									"value": "Vercel"
+								},
+								{
+									"key": "Strict-Transport-Security",
+									"value": "max-age=31536000; includeSubDomains"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								},
+								{
+									"key": "X-Content-Type-Options",
+									"value": "nosniff"
+								},
+								{
+									"key": "X-Dns-Prefetch-Control",
+									"value": "off"
+								},
+								{
+									"key": "X-Download-Options",
+									"value": "noopen"
+								},
+								{
+									"key": "X-Frame-Options",
+									"value": "SAMEORIGIN"
+								},
+								{
+									"key": "X-Permitted-Cross-Domain-Policies",
+									"value": "none"
+								},
+								{
+									"key": "X-Vercel-Cache",
+									"value": "MISS"
+								},
+								{
+									"key": "X-Vercel-Id",
+									"value": "fra1::iad1::5v8qs-1757178359140-06f95bfe119d"
+								},
+								{
+									"key": "X-Xss-Protection",
+									"value": "0"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"access_token\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im1vaGFhYmRhbGxhaDIwMDIyODdAZ21haWwuY29tIiwic3ViIjoiMGU2NDJiNmEtYTFlOS00M2I4LThlZDgtNzgyZjZjNjI1MjI2Iiwicm9sZSI6InN0dWRlbnQiLCJpYXQiOjE3NTcxNzgzNTksImV4cCI6MTc1NzI2NDc1OX0.LQ_DF-UAMOyjbNnhI6AXv8z0JsNizz3NX4QnnpGy-mU\"\n}"
+						}
+					]
+				},
+				{
+					"name": "password reset",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"mohaabdallah2002287@gmail.com\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://student-s-and-techer.vercel.app/auth/request-password-reset",
+							"protocol": "https",
+							"host": [
+								"student-s-and-techer",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"auth",
+								"request-password-reset"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "New Request",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"email\": \"mohaabdallah2002287@gmail.com\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "https://student-s-and-techer.vercel.app/auth/request-password-reset",
+									"protocol": "https",
+									"host": [
+										"student-s-and-techer",
+										"vercel",
+										"app"
+									],
+									"path": [
+										"auth",
+										"request-password-reset"
+									]
+								}
+							},
+							"status": "Created",
+							"code": 201,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Access-Control-Allow-Credentials",
+									"value": "true"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "public, max-age=0, must-revalidate"
+								},
+								{
+									"key": "Content-Length",
+									"value": "0"
+								},
+								{
+									"key": "Content-Security-Policy",
+									"value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+								},
+								{
+									"key": "Cross-Origin-Opener-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Cross-Origin-Resource-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Date",
+									"value": "Sat, 06 Sep 2025 17:29:13 GMT"
+								},
+								{
+									"key": "Origin-Agent-Cluster",
+									"value": "?1"
+								},
+								{
+									"key": "Referrer-Policy",
+									"value": "no-referrer"
+								},
+								{
+									"key": "Server",
+									"value": "Vercel"
+								},
+								{
+									"key": "Strict-Transport-Security",
+									"value": "max-age=31536000; includeSubDomains"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								},
+								{
+									"key": "X-Content-Type-Options",
+									"value": "nosniff"
+								},
+								{
+									"key": "X-Dns-Prefetch-Control",
+									"value": "off"
+								},
+								{
+									"key": "X-Download-Options",
+									"value": "noopen"
+								},
+								{
+									"key": "X-Frame-Options",
+									"value": "SAMEORIGIN"
+								},
+								{
+									"key": "X-Permitted-Cross-Domain-Policies",
+									"value": "none"
+								},
+								{
+									"key": "X-Vercel-Cache",
+									"value": "MISS"
+								},
+								{
+									"key": "X-Vercel-Id",
+									"value": "fra1::iad1::pm68m-1757179748050-0975cf95eb57"
+								},
+								{
+									"key": "X-Xss-Protection",
+									"value": "0"
+								}
+							],
+							"cookie": [],
+							"body": null
+						}
+					]
+				},
+				{
+					"name": "confirm password reset",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"newPassword\": \"zxcvbnm12\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://student-s-and-techer.vercel.app/auth/reset-password/0377363d-f149-4164-97af-b7d1ebcbe42b",
+							"protocol": "https",
+							"host": [
+								"student-s-and-techer",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"auth",
+								"reset-password",
+								"0377363d-f149-4164-97af-b7d1ebcbe42b"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "confirm password reset",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"newPassword\": \"zxcvbnm12\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "https://student-s-and-techer.vercel.app/auth/reset-password/0377363d-f149-4164-97af-b7d1ebcbe42b",
+									"protocol": "https",
+									"host": [
+										"student-s-and-techer",
+										"vercel",
+										"app"
+									],
+									"path": [
+										"auth",
+										"reset-password",
+										"0377363d-f149-4164-97af-b7d1ebcbe42b"
+									]
+								}
+							},
+							"status": "Created",
+							"code": 201,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Access-Control-Allow-Credentials",
+									"value": "true"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "public, max-age=0, must-revalidate"
+								},
+								{
+									"key": "Content-Length",
+									"value": "4"
+								},
+								{
+									"key": "Content-Security-Policy",
+									"value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+								},
+								{
+									"key": "Content-Type",
+									"value": "text/html; charset=utf-8"
+								},
+								{
+									"key": "Cross-Origin-Opener-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Cross-Origin-Resource-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Date",
+									"value": "Sat, 06 Sep 2025 17:42:59 GMT"
+								},
+								{
+									"key": "Etag",
+									"value": "W/\"4-X/5TO4MPCKAyY0ipFgr6/IraRNs\""
+								},
+								{
+									"key": "Origin-Agent-Cluster",
+									"value": "?1"
+								},
+								{
+									"key": "Referrer-Policy",
+									"value": "no-referrer"
+								},
+								{
+									"key": "Server",
+									"value": "Vercel"
+								},
+								{
+									"key": "Strict-Transport-Security",
+									"value": "max-age=31536000; includeSubDomains"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								},
+								{
+									"key": "X-Content-Type-Options",
+									"value": "nosniff"
+								},
+								{
+									"key": "X-Dns-Prefetch-Control",
+									"value": "off"
+								},
+								{
+									"key": "X-Download-Options",
+									"value": "noopen"
+								},
+								{
+									"key": "X-Frame-Options",
+									"value": "SAMEORIGIN"
+								},
+								{
+									"key": "X-Permitted-Cross-Domain-Policies",
+									"value": "none"
+								},
+								{
+									"key": "X-Vercel-Cache",
+									"value": "MISS"
+								},
+								{
+									"key": "X-Vercel-Id",
+									"value": "fra1::iad1::gf5d6-1757180575616-4ca38af0f6da"
+								},
+								{
+									"key": "X-Xss-Protection",
+									"value": "0"
+								}
+							],
+							"cookie": [],
+							"body": "true"
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "courses",
+			"item": [
+				{
+					"name": "create course",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"title\": \"course1\",\r\n    \"description\":\"new course1 by techer aadsajdfa;;ad\",\r\n    \"validity\":\"1w\" //1w,2w,1m,1y as 1weak 2waeks\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://student-s-and-techer.vercel.app/courses",
+							"protocol": "https",
+							"host": [
+								"student-s-and-techer",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"courses"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "New Request",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"title\": \"course1\",\r\n    \"description\":\"new course1 by techer aadsajdfa;;ad\",\r\n    \"validity\":\"1w\" //1w,2w,1m,1y as 1weak 2waeks\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "https://student-s-and-techer.vercel.app/courses",
+									"protocol": "https",
+									"host": [
+										"student-s-and-techer",
+										"vercel",
+										"app"
+									],
+									"path": [
+										"courses"
+									]
+								}
+							},
+							"status": "Created",
+							"code": 201,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Access-Control-Allow-Credentials",
+									"value": "true"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "public, max-age=0, must-revalidate"
+								},
+								{
+									"key": "Content-Length",
+									"value": "223"
+								},
+								{
+									"key": "Content-Security-Policy",
+									"value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Cross-Origin-Opener-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Cross-Origin-Resource-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Date",
+									"value": "Mon, 08 Sep 2025 13:58:21 GMT"
+								},
+								{
+									"key": "Etag",
+									"value": "W/\"df-Bn4bJq8OOUdK+UQaRX47ivqmV/k\""
+								},
+								{
+									"key": "Origin-Agent-Cluster",
+									"value": "?1"
+								},
+								{
+									"key": "Referrer-Policy",
+									"value": "no-referrer"
+								},
+								{
+									"key": "Server",
+									"value": "Vercel"
+								},
+								{
+									"key": "Strict-Transport-Security",
+									"value": "max-age=31536000; includeSubDomains"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								},
+								{
+									"key": "X-Content-Type-Options",
+									"value": "nosniff"
+								},
+								{
+									"key": "X-Dns-Prefetch-Control",
+									"value": "off"
+								},
+								{
+									"key": "X-Download-Options",
+									"value": "noopen"
+								},
+								{
+									"key": "X-Frame-Options",
+									"value": "SAMEORIGIN"
+								},
+								{
+									"key": "X-Permitted-Cross-Domain-Policies",
+									"value": "none"
+								},
+								{
+									"key": "X-Vercel-Cache",
+									"value": "MISS"
+								},
+								{
+									"key": "X-Vercel-Id",
+									"value": "fra1::iad1::5smwx-1757339900583-7839ac6a766f"
+								},
+								{
+									"key": "X-Xss-Protection",
+									"value": "0"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": 1,\n    \"title\": \"course1\",\n    \"description\": \"new course1 by techer aadsajdfa;;ad\",\n    \"teacherId\": \"0e09625a-44cb-4215-b6d4-aadc6161dee9\",\n    \"validity\": \"1w\",\n    \"createdAt\": \"2025-09-08T13:58:21.198Z\",\n    \"updatedAt\": \"2025-09-08T13:58:21.198Z\"\n}"
+						}
+					]
+				},
+				{
+					"name": "add content course",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "type",
+									"value": "video",
+									"description": "video or document or exam or pdf or assignment",
+									"type": "text"
+								},
+								{
+									"key": "file",
+									"type": "file",
+									"src": "/C:/Users/pc/Downloads/techer.mp4"
+								}
+							]
+						},
+						"url": {
+							"raw": "https://student-s-and-techer.vercel.app/courses/1/content",
+							"protocol": "https",
+							"host": [
+								"student-s-and-techer",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"courses",
+								"1",
+								"content"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "add content",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "type",
+											"value": "video",
+											"type": "text"
+										},
+										{
+											"key": "file",
+											"type": "file",
+											"src": "/C:/Users/pc/Downloads/techer.mp4"
+										}
+									]
+								},
+								"url": {
+									"raw": "http://localhost:3000/courses/1/content",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"courses",
+										"1",
+										"content"
+									]
+								}
+							},
+							"status": "Created",
+							"code": 201,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Content-Security-Policy",
+									"value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+								},
+								{
+									"key": "Cross-Origin-Opener-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Cross-Origin-Resource-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Origin-Agent-Cluster",
+									"value": "?1"
+								},
+								{
+									"key": "Referrer-Policy",
+									"value": "no-referrer"
+								},
+								{
+									"key": "Strict-Transport-Security",
+									"value": "max-age=31536000; includeSubDomains"
+								},
+								{
+									"key": "X-Content-Type-Options",
+									"value": "nosniff"
+								},
+								{
+									"key": "X-DNS-Prefetch-Control",
+									"value": "off"
+								},
+								{
+									"key": "X-Download-Options",
+									"value": "noopen"
+								},
+								{
+									"key": "X-Frame-Options",
+									"value": "SAMEORIGIN"
+								},
+								{
+									"key": "X-Permitted-Cross-Domain-Policies",
+									"value": "none"
+								},
+								{
+									"key": "X-XSS-Protection",
+									"value": "0"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Content-Length",
+									"value": "793"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"319-d60BfbBk1w33LWzJKNEqjHDrsaY\""
+								},
+								{
+									"key": "Date",
+									"value": "Mon, 08 Sep 2025 16:15:26 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": 1,\n    \"title\": \"course1\",\n    \"description\": \"new course1 by techer aadsajdfa;;ad\",\n    \"teacher\": {\n        \"id\": \"0e09625a-44cb-4215-b6d4-aadc6161dee9\",\n        \"email\": \"mohaabdallah2002287@gmail.com\",\n        \"password\": \"$2b$10$GD8nJzLgeSbSZ2kIqbtT2u2jEBujL.dAcZfhQF./FguqyHXLKYpHi\",\n        \"name\": \"mohamed\",\n        \"role\": \"teacher\",\n        \"whatsappNumber\": \"01014775843\",\n        \"isAccountActive\": false,\n        \"isVerified\": true,\n        \"createdAt\": \"2025-09-08T20:55:20.120Z\",\n        \"updatedAt\": \"2025-09-08T20:55:20.120Z\"\n    },\n    \"teacherId\": \"0e09625a-44cb-4215-b6d4-aadc6161dee9\",\n    \"validity\": \"1w\",\n    \"content\": [\n        {\n            \"id\": 1,\n            \"title\": \"techer.mp4\",\n            \"url\": \"https://studtech.s3.eu-west-1.amazonaws.com/23aaf723cb90251c83c3772778d121e4techer.mp4\",\n            \"type\": \"video\",\n            \"pdfUrl\": null,\n            \"examUrl\": null,\n            \"assignmentUrl\": null,\n            \"courseId\": 1\n        }\n    ],\n    \"createdAt\": \"2025-09-08T20:58:21.198Z\",\n    \"updatedAt\": \"2025-09-08T20:58:21.198Z\"\n}"
+						}
+					]
+				},
+				{
+					"name": "get content of course by id of content",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://student-s-and-techer.vercel.app/courses/1/content/1/secure-url",
+							"protocol": "https",
+							"host": [
+								"student-s-and-techer",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"courses",
+								"1",
+								"content",
+								"1",
+								"secure-url"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "New Request",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "https://student-s-and-techer.vercel.app/courses/1/content/1/secure-url",
+									"protocol": "https",
+									"host": [
+										"student-s-and-techer",
+										"vercel",
+										"app"
+									],
+									"path": [
+										"courses",
+										"1",
+										"content",
+										"1",
+										"secure-url"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Access-Control-Allow-Credentials",
+									"value": "true"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "public, max-age=0, must-revalidate"
+								},
+								{
+									"key": "Content-Length",
+									"value": "450"
+								},
+								{
+									"key": "Content-Security-Policy",
+									"value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Cross-Origin-Opener-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Cross-Origin-Resource-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 09 Sep 2025 00:39:40 GMT"
+								},
+								{
+									"key": "Etag",
+									"value": "W/\"1c2-64+xUeLu8pNKDaoHoDtgBltm1ck\""
+								},
+								{
+									"key": "Origin-Agent-Cluster",
+									"value": "?1"
+								},
+								{
+									"key": "Referrer-Policy",
+									"value": "no-referrer"
+								},
+								{
+									"key": "Server",
+									"value": "Vercel"
+								},
+								{
+									"key": "Strict-Transport-Security",
+									"value": "max-age=31536000; includeSubDomains"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								},
+								{
+									"key": "X-Content-Type-Options",
+									"value": "nosniff"
+								},
+								{
+									"key": "X-Dns-Prefetch-Control",
+									"value": "off"
+								},
+								{
+									"key": "X-Download-Options",
+									"value": "noopen"
+								},
+								{
+									"key": "X-Frame-Options",
+									"value": "SAMEORIGIN"
+								},
+								{
+									"key": "X-Permitted-Cross-Domain-Policies",
+									"value": "none"
+								},
+								{
+									"key": "X-Vercel-Cache",
+									"value": "BYPASS"
+								},
+								{
+									"key": "X-Vercel-Id",
+									"value": "fra1::iad1::stnkq-1757378379681-a3160eb8abc6"
+								},
+								{
+									"key": "X-Xss-Protection",
+									"value": "0"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"secureUrl\": \"https://studtech.s3.us-east-1.amazonaws.com/23aaf723cb90251c83c3772778d121e4techer.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAZA5PD56OMFRFFY6W%2F20250909%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250909T003940Z&X-Amz-Expires=3600&X-Amz-Signature=c069af99c4e2ecce6ab3b330fc8ca1483bcb32d41db76285cfeb1b50e5580680&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject\"\n}"
+						}
+					]
+				},
+				{
+					"name": "https://studtech.s3.us-east-1.amazonaws.com/23aaf723cb90251c83c3772778d121e4techer.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAZA5PD56OMFRFFY6W%2F20250909%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://studtech.s3.us-east-1.amazonaws.com/23aaf723cb90251c83c3772778d121e4techer.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAZA5PD56OMFRFFY6W%2F20250909%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250909T003940Z&X-Amz-Expires=3600&X-Amz-Signature=c069af99c4e2ecce6ab3b330fc8ca1483bcb32d41db76285cfeb1b50e5580680&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+							"protocol": "https",
+							"host": [
+								"studtech",
+								"s3",
+								"us-east-1",
+								"amazonaws",
+								"com"
+							],
+							"path": [
+								"23aaf723cb90251c83c3772778d121e4techer.mp4"
+							],
+							"query": [
+								{
+									"key": "X-Amz-Algorithm",
+									"value": "AWS4-HMAC-SHA256"
+								},
+								{
+									"key": "X-Amz-Content-Sha256",
+									"value": "UNSIGNED-PAYLOAD"
+								},
+								{
+									"key": "X-Amz-Credential",
+									"value": "AKIAZA5PD56OMFRFFY6W%2F20250909%2Fus-east-1%2Fs3%2Faws4_request"
+								},
+								{
+									"key": "X-Amz-Date",
+									"value": "20250909T003940Z"
+								},
+								{
+									"key": "X-Amz-Expires",
+									"value": "3600"
+								},
+								{
+									"key": "X-Amz-Signature",
+									"value": "c069af99c4e2ecce6ab3b330fc8ca1483bcb32d41db76285cfeb1b50e5580680"
+								},
+								{
+									"key": "X-Amz-SignedHeaders",
+									"value": "host"
+								},
+								{
+									"key": "x-amz-checksum-mode",
+									"value": "ENABLED"
+								},
+								{
+									"key": "x-id",
+									"value": "GetObject"
+								}
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "https://studtech.s3.us-east-1.amazonaws.com/23aaf723cb90251c83c3772778d121e4techer.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAZA5PD56OMFRFFY6W%2F20250909%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "https://studtech.s3.us-east-1.amazonaws.com/23aaf723cb90251c83c3772778d121e4techer.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAZA5PD56OMFRFFY6W%2F20250909%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250909T003940Z&X-Amz-Expires=3600&X-Amz-Signature=c069af99c4e2ecce6ab3b330fc8ca1483bcb32d41db76285cfeb1b50e5580680&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+									"protocol": "https",
+									"host": [
+										"studtech",
+										"s3",
+										"us-east-1",
+										"amazonaws",
+										"com"
+									],
+									"path": [
+										"23aaf723cb90251c83c3772778d121e4techer.mp4"
+									],
+									"query": [
+										{
+											"key": "X-Amz-Algorithm",
+											"value": "AWS4-HMAC-SHA256"
+										},
+										{
+											"key": "X-Amz-Content-Sha256",
+											"value": "UNSIGNED-PAYLOAD"
+										},
+										{
+											"key": "X-Amz-Credential",
+											"value": "AKIAZA5PD56OMFRFFY6W%2F20250909%2Fus-east-1%2Fs3%2Faws4_request"
+										},
+										{
+											"key": "X-Amz-Date",
+											"value": "20250909T003940Z"
+										},
+										{
+											"key": "X-Amz-Expires",
+											"value": "3600"
+										},
+										{
+											"key": "X-Amz-Signature",
+											"value": "c069af99c4e2ecce6ab3b330fc8ca1483bcb32d41db76285cfeb1b50e5580680"
+										},
+										{
+											"key": "X-Amz-SignedHeaders",
+											"value": "host"
+										},
+										{
+											"key": "x-amz-checksum-mode",
+											"value": "ENABLED"
+										},
+										{
+											"key": "x-id",
+											"value": "GetObject"
+										}
+									]
+								}
+							},
+							"status": "Moved Permanently",
+							"code": 301,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "x-amz-bucket-region",
+									"value": "eu-west-1"
+								},
+								{
+									"key": "x-amz-request-id",
+									"value": "A7SBXNMJCQFVNNVX"
+								},
+								{
+									"key": "x-amz-id-2",
+									"value": "rWLS4JQX/yCjKwkgfoFwubfgn9cTogXLMvV88xTovT3nFZWrH+mMgS6WWeHiYnF4aki7R+LTCmE="
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/xml"
+								},
+								{
+									"key": "Transfer-Encoding",
+									"value": "chunked"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 09 Sep 2025 00:40:39 GMT"
+								},
+								{
+									"key": "Server",
+									"value": "AmazonS3"
+								}
+							],
+							"cookie": [],
+							"body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error>\n    <Code>PermanentRedirect</Code>\n    <Message>The bucket you are attempting to access must be addressed using the specified endpoint. Please send all future requests to this endpoint.</Message>\n    <Endpoint>studtech.s3-eu-west-1.amazonaws.com</Endpoint>\n    <Bucket>studtech</Bucket>\n    <RequestId>A7SBXNMJCQFVNNVX</RequestId>\n    <HostId>rWLS4JQX/yCjKwkgfoFwubfgn9cTogXLMvV88xTovT3nFZWrH+mMgS6WWeHiYnF4aki7R+LTCmE=</HostId>\n</Error>"
+						}
+					]
+				},
+				{
+					"name": "get all course",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://student-s-and-techer.vercel.app/courses",
+							"protocol": "https",
+							"host": [
+								"student-s-and-techer",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"courses"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "New Request",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "https://student-s-and-techer.vercel.app/courses",
+									"protocol": "https",
+									"host": [
+										"student-s-and-techer",
+										"vercel",
+										"app"
+									],
+									"path": [
+										"courses"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Access-Control-Allow-Credentials",
+									"value": "true"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "public, max-age=0, must-revalidate"
+								},
+								{
+									"key": "Content-Length",
+									"value": "795"
+								},
+								{
+									"key": "Content-Security-Policy",
+									"value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Cross-Origin-Opener-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Cross-Origin-Resource-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 09 Sep 2025 00:46:38 GMT"
+								},
+								{
+									"key": "Etag",
+									"value": "W/\"31b-3WryG56+2PhB8IScnAyRdmuzFfc\""
+								},
+								{
+									"key": "Origin-Agent-Cluster",
+									"value": "?1"
+								},
+								{
+									"key": "Referrer-Policy",
+									"value": "no-referrer"
+								},
+								{
+									"key": "Server",
+									"value": "Vercel"
+								},
+								{
+									"key": "Strict-Transport-Security",
+									"value": "max-age=31536000; includeSubDomains"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								},
+								{
+									"key": "X-Content-Type-Options",
+									"value": "nosniff"
+								},
+								{
+									"key": "X-Dns-Prefetch-Control",
+									"value": "off"
+								},
+								{
+									"key": "X-Download-Options",
+									"value": "noopen"
+								},
+								{
+									"key": "X-Frame-Options",
+									"value": "SAMEORIGIN"
+								},
+								{
+									"key": "X-Permitted-Cross-Domain-Policies",
+									"value": "none"
+								},
+								{
+									"key": "X-Vercel-Cache",
+									"value": "BYPASS"
+								},
+								{
+									"key": "X-Vercel-Id",
+									"value": "fra1::iad1::qtd2w-1757378794147-facccad8017a"
+								},
+								{
+									"key": "X-Xss-Protection",
+									"value": "0"
+								}
+							],
+							"cookie": [],
+							"body": "[\n    {\n        \"id\": 1,\n        \"title\": \"course1\",\n        \"description\": \"new course1 by techer aadsajdfa;;ad\",\n        \"teacher\": {\n            \"id\": \"0e09625a-44cb-4215-b6d4-aadc6161dee9\",\n            \"email\": \"mohaabdallah2002287@gmail.com\",\n            \"password\": \"$2b$10$GD8nJzLgeSbSZ2kIqbtT2u2jEBujL.dAcZfhQF./FguqyHXLKYpHi\",\n            \"name\": \"mohamed\",\n            \"role\": \"teacher\",\n            \"whatsappNumber\": \"01014775843\",\n            \"isAccountActive\": false,\n            \"isVerified\": true,\n            \"createdAt\": \"2025-09-08T13:55:20.120Z\",\n            \"updatedAt\": \"2025-09-08T13:55:20.120Z\"\n        },\n        \"teacherId\": \"0e09625a-44cb-4215-b6d4-aadc6161dee9\",\n        \"validity\": \"1w\",\n        \"content\": [\n            {\n                \"id\": 1,\n                \"title\": \"techer.mp4\",\n                \"url\": \"https://studtech.s3.eu-west-1.amazonaws.com/23aaf723cb90251c83c3772778d121e4techer.mp4\",\n                \"type\": \"video\",\n                \"pdfUrl\": null,\n                \"examUrl\": null,\n                \"assignmentUrl\": null,\n                \"courseId\": 1\n            }\n        ],\n        \"createdAt\": \"2025-09-08T13:58:21.198Z\",\n        \"updatedAt\": \"2025-09-08T13:58:21.198Z\"\n    }\n]"
+						}
+					]
+				},
+				{
+					"name": "get content by id",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://student-s-and-techer.vercel.app/courses/1",
+							"protocol": "https",
+							"host": [
+								"student-s-and-techer",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"courses",
+								"1"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "New Request",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "https://student-s-and-techer.vercel.app/courses/1",
+									"protocol": "https",
+									"host": [
+										"student-s-and-techer",
+										"vercel",
+										"app"
+									],
+									"path": [
+										"courses",
+										"1"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Access-Control-Allow-Credentials",
+									"value": "true"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "public, max-age=0, must-revalidate"
+								},
+								{
+									"key": "Content-Length",
+									"value": "793"
+								},
+								{
+									"key": "Content-Security-Policy",
+									"value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Cross-Origin-Opener-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Cross-Origin-Resource-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 09 Sep 2025 00:51:06 GMT"
+								},
+								{
+									"key": "Etag",
+									"value": "W/\"319-ZtfLxCBj9sAi4eaGZKVbQFEtrwU\""
+								},
+								{
+									"key": "Origin-Agent-Cluster",
+									"value": "?1"
+								},
+								{
+									"key": "Referrer-Policy",
+									"value": "no-referrer"
+								},
+								{
+									"key": "Server",
+									"value": "Vercel"
+								},
+								{
+									"key": "Strict-Transport-Security",
+									"value": "max-age=31536000; includeSubDomains"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								},
+								{
+									"key": "X-Content-Type-Options",
+									"value": "nosniff"
+								},
+								{
+									"key": "X-Dns-Prefetch-Control",
+									"value": "off"
+								},
+								{
+									"key": "X-Download-Options",
+									"value": "noopen"
+								},
+								{
+									"key": "X-Frame-Options",
+									"value": "SAMEORIGIN"
+								},
+								{
+									"key": "X-Permitted-Cross-Domain-Policies",
+									"value": "none"
+								},
+								{
+									"key": "X-Vercel-Cache",
+									"value": "BYPASS"
+								},
+								{
+									"key": "X-Vercel-Id",
+									"value": "fra1::iad1::g7txz-1757379065512-a7bb7facd48f"
+								},
+								{
+									"key": "X-Xss-Protection",
+									"value": "0"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": 1,\n    \"title\": \"course1\",\n    \"description\": \"new course1 by techer aadsajdfa;;ad\",\n    \"teacher\": {\n        \"id\": \"0e09625a-44cb-4215-b6d4-aadc6161dee9\",\n        \"email\": \"mohaabdallah2002287@gmail.com\",\n        \"password\": \"$2b$10$GD8nJzLgeSbSZ2kIqbtT2u2jEBujL.dAcZfhQF./FguqyHXLKYpHi\",\n        \"name\": \"mohamed\",\n        \"role\": \"teacher\",\n        \"whatsappNumber\": \"01014775843\",\n        \"isAccountActive\": false,\n        \"isVerified\": true,\n        \"createdAt\": \"2025-09-08T13:55:20.120Z\",\n        \"updatedAt\": \"2025-09-08T13:55:20.120Z\"\n    },\n    \"teacherId\": \"0e09625a-44cb-4215-b6d4-aadc6161dee9\",\n    \"validity\": \"1w\",\n    \"content\": [\n        {\n            \"id\": 1,\n            \"title\": \"techer.mp4\",\n            \"url\": \"https://studtech.s3.eu-west-1.amazonaws.com/23aaf723cb90251c83c3772778d121e4techer.mp4\",\n            \"type\": \"video\",\n            \"pdfUrl\": null,\n            \"examUrl\": null,\n            \"assignmentUrl\": null,\n            \"courseId\": 1\n        }\n    ],\n    \"createdAt\": \"2025-09-08T13:58:21.198Z\",\n    \"updatedAt\": \"2025-09-08T13:58:21.198Z\"\n}"
+						}
+					]
+				},
+				{
+					"name": "update course",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"title\": \"course1 edit\",\r\n    \"description\":\"new course1 by techer aadsajdfa;;ad\",\r\n    \"validity\":\"1m\" //1w,2w,1m,1y as 1weak 2waeks\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://student-s-and-techer.vercel.app/courses/1",
+							"protocol": "https",
+							"host": [
+								"student-s-and-techer",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"courses",
+								"1"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "New Request",
+							"originalRequest": {
+								"method": "PATCH",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"title\": \"course1 edit\",\r\n    \"description\":\"new course1 by techer aadsajdfa;;ad\",\r\n    \"validity\":\"1m\" //1w,2w,1m,1y as 1weak 2waeks\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "https://student-s-and-techer.vercel.app/courses/1",
+									"protocol": "https",
+									"host": [
+										"student-s-and-techer",
+										"vercel",
+										"app"
+									],
+									"path": [
+										"courses",
+										"1"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Access-Control-Allow-Credentials",
+									"value": "true"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "public, max-age=0, must-revalidate"
+								},
+								{
+									"key": "Content-Length",
+									"value": "798"
+								},
+								{
+									"key": "Content-Security-Policy",
+									"value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Cross-Origin-Opener-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Cross-Origin-Resource-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 09 Sep 2025 01:03:29 GMT"
+								},
+								{
+									"key": "Etag",
+									"value": "W/\"31e-SI9KuCaCweXYbrKhMD6YukWMOF4\""
+								},
+								{
+									"key": "Origin-Agent-Cluster",
+									"value": "?1"
+								},
+								{
+									"key": "Referrer-Policy",
+									"value": "no-referrer"
+								},
+								{
+									"key": "Server",
+									"value": "Vercel"
+								},
+								{
+									"key": "Strict-Transport-Security",
+									"value": "max-age=31536000; includeSubDomains"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								},
+								{
+									"key": "X-Content-Type-Options",
+									"value": "nosniff"
+								},
+								{
+									"key": "X-Dns-Prefetch-Control",
+									"value": "off"
+								},
+								{
+									"key": "X-Download-Options",
+									"value": "noopen"
+								},
+								{
+									"key": "X-Frame-Options",
+									"value": "SAMEORIGIN"
+								},
+								{
+									"key": "X-Permitted-Cross-Domain-Policies",
+									"value": "none"
+								},
+								{
+									"key": "X-Vercel-Cache",
+									"value": "MISS"
+								},
+								{
+									"key": "X-Vercel-Id",
+									"value": "fra1::iad1::5dwcs-1757379808428-7c95f08fae3e"
+								},
+								{
+									"key": "X-Xss-Protection",
+									"value": "0"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": 1,\n    \"title\": \"course1 edit\",\n    \"description\": \"new course1 by techer aadsajdfa;;ad\",\n    \"teacher\": {\n        \"id\": \"0e09625a-44cb-4215-b6d4-aadc6161dee9\",\n        \"email\": \"mohaabdallah2002287@gmail.com\",\n        \"password\": \"$2b$10$GD8nJzLgeSbSZ2kIqbtT2u2jEBujL.dAcZfhQF./FguqyHXLKYpHi\",\n        \"name\": \"mohamed\",\n        \"role\": \"teacher\",\n        \"whatsappNumber\": \"01014775843\",\n        \"isAccountActive\": false,\n        \"isVerified\": true,\n        \"createdAt\": \"2025-09-08T13:55:20.120Z\",\n        \"updatedAt\": \"2025-09-08T13:55:20.120Z\"\n    },\n    \"teacherId\": \"0e09625a-44cb-4215-b6d4-aadc6161dee9\",\n    \"validity\": \"1m\",\n    \"content\": [\n        {\n            \"id\": 1,\n            \"title\": \"techer.mp4\",\n            \"url\": \"https://studtech.s3.eu-west-1.amazonaws.com/23aaf723cb90251c83c3772778d121e4techer.mp4\",\n            \"type\": \"video\",\n            \"pdfUrl\": null,\n            \"examUrl\": null,\n            \"assignmentUrl\": null,\n            \"courseId\": 1\n        }\n    ],\n    \"createdAt\": \"2025-09-08T13:58:21.198Z\",\n    \"updatedAt\": \"2025-09-08T13:58:21.198Z\"\n}"
+						}
+					]
+				},
+				{
+					"name": "delete course",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "https://student-s-and-techer.vercel.app/courses/1",
+							"protocol": "https",
+							"host": [
+								"student-s-and-techer",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"courses",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "payment",
+			"item": [
+				{
+					"name": "payments subscription",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "file",
+									"type": "file",
+									"src": "/C:/Users/pc/Pictures/Saved Pictures/Screenshot 2025-09-09 131651.png"
+								},
+								{
+									"key": "senderPhone",
+									"value": "01014775843",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:3000/payments/subscription",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"payments",
+								"subscription"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "payments subscription",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "file",
+											"type": "file",
+											"src": "/C:/Users/pc/Pictures/Saved Pictures/Screenshot 2025-09-09 131651.png"
+										},
+										{
+											"key": "senderPhone",
+											"value": "01014775843",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "http://localhost:3000/payments/subscription",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"payments",
+										"subscription"
+									]
+								}
+							},
+							"status": "Created",
+							"code": 201,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Content-Security-Policy",
+									"value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+								},
+								{
+									"key": "Cross-Origin-Opener-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Cross-Origin-Resource-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Origin-Agent-Cluster",
+									"value": "?1"
+								},
+								{
+									"key": "Referrer-Policy",
+									"value": "no-referrer"
+								},
+								{
+									"key": "Strict-Transport-Security",
+									"value": "max-age=31536000; includeSubDomains"
+								},
+								{
+									"key": "X-Content-Type-Options",
+									"value": "nosniff"
+								},
+								{
+									"key": "X-DNS-Prefetch-Control",
+									"value": "off"
+								},
+								{
+									"key": "X-Download-Options",
+									"value": "noopen"
+								},
+								{
+									"key": "X-Frame-Options",
+									"value": "SAMEORIGIN"
+								},
+								{
+									"key": "X-Permitted-Cross-Domain-Policies",
+									"value": "none"
+								},
+								{
+									"key": "X-XSS-Protection",
+									"value": "0"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Content-Length",
+									"value": "338"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"152-28RuErThL4xU/yL3UtyIiVLkxjM\""
+								},
+								{
+									"key": "Date",
+									"value": "Thu, 11 Sep 2025 06:58:45 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": 1,\n    \"teacherId\": \"0e09625a-44cb-4215-b6d4-aadc6161dee9\",\n    \"amount\": 500,\n    \"receiptScreenshotUrl\": \"https://studtech.s3.eu-west-1.amazonaws.com/ac32d10961fa434ce83b4cbbe2c2a7f1010Screenshot%202025-09-09%20131651.png\",\n    \"senderPhone\": \"01014775843\",\n    \"status\": \"pending\",\n    \"createdAt\": \"2025-09-11T13:58:45.657Z\",\n    \"updatedAt\": \"2025-09-11T13:58:45.657Z\"\n}"
+						}
+					]
+				},
+				{
+					"name": "get payments by admins",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://student-s-and-techer.vercel.app/payments",
+							"protocol": "https",
+							"host": [
+								"student-s-and-techer",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"payments"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "get payments by admins",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "https://student-s-and-techer.vercel.app/payments",
+									"protocol": "https",
+									"host": [
+										"student-s-and-techer",
+										"vercel",
+										"app"
+									],
+									"path": [
+										"payments"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Access-Control-Allow-Credentials",
+									"value": "true"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "public, max-age=0, must-revalidate"
+								},
+								{
+									"key": "Content-Length",
+									"value": "670"
+								},
+								{
+									"key": "Content-Security-Policy",
+									"value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Cross-Origin-Opener-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Cross-Origin-Resource-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Date",
+									"value": "Thu, 11 Sep 2025 07:16:55 GMT"
+								},
+								{
+									"key": "Etag",
+									"value": "W/\"29e-xu97c3Lx1/OeJZ9WIAU6bHo0i3E\""
+								},
+								{
+									"key": "Origin-Agent-Cluster",
+									"value": "?1"
+								},
+								{
+									"key": "Referrer-Policy",
+									"value": "no-referrer"
+								},
+								{
+									"key": "Server",
+									"value": "Vercel"
+								},
+								{
+									"key": "Strict-Transport-Security",
+									"value": "max-age=31536000; includeSubDomains"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								},
+								{
+									"key": "X-Content-Type-Options",
+									"value": "nosniff"
+								},
+								{
+									"key": "X-Dns-Prefetch-Control",
+									"value": "off"
+								},
+								{
+									"key": "X-Download-Options",
+									"value": "noopen"
+								},
+								{
+									"key": "X-Frame-Options",
+									"value": "SAMEORIGIN"
+								},
+								{
+									"key": "X-Permitted-Cross-Domain-Policies",
+									"value": "none"
+								},
+								{
+									"key": "X-Vercel-Cache",
+									"value": "BYPASS"
+								},
+								{
+									"key": "X-Vercel-Id",
+									"value": "fra1::iad1::ssjlk-1757575015711-f887ce08b53b"
+								},
+								{
+									"key": "X-Xss-Protection",
+									"value": "0"
+								}
+							],
+							"cookie": [],
+							"body": "[\n    {\n        \"id\": 1,\n        \"teacher\": {\n            \"id\": \"0e09625a-44cb-4215-b6d4-aadc6161dee9\",\n            \"email\": \"mohaabdallah2002287@gmail.com\",\n            \"password\": \"$2b$10$GD8nJzLgeSbSZ2kIqbtT2u2jEBujL.dAcZfhQF./FguqyHXLKYpHi\",\n            \"name\": \"mohamed\",\n            \"role\": \"admin\",\n            \"whatsappNumber\": \"01014775843\",\n            \"isAccountActive\": false,\n            \"isVerified\": true,\n            \"createdAt\": \"2025-09-08T13:55:20.120Z\",\n            \"updatedAt\": \"2025-09-08T13:55:20.120Z\"\n        },\n        \"teacherId\": \"0e09625a-44cb-4215-b6d4-aadc6161dee9\",\n        \"amount\": \"500.00\",\n        \"receiptScreenshotUrl\": \"https://studtech.s3.eu-west-1.amazonaws.com/ac32d10961fa434ce83b4cbbe2c2a7f1010Screenshot%202025-09-09%20131651.png\",\n        \"status\": \"pending\",\n        \"createdAt\": \"2025-09-11T06:58:45.657Z\",\n        \"updatedAt\": \"2025-09-11T06:58:45.657Z\"\n    }\n]"
+						}
+					]
+				},
+				{
+					"name": "test photo",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://studtech.s3.eu-west-1.amazonaws.com/ac32d10961fa434ce83b4cbbe2c2a7f1010Screenshot%202025-09-09%20131651.png",
+							"protocol": "https",
+							"host": [
+								"studtech",
+								"s3",
+								"eu-west-1",
+								"amazonaws",
+								"com"
+							],
+							"path": [
+								"ac32d10961fa434ce83b4cbbe2c2a7f1010Screenshot%202025-09-09%20131651.png"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "approve by admin",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"url": {
+							"raw": "https://student-s-and-techer.vercel.app/payments/1/approve",
+							"protocol": "https",
+							"host": [
+								"student-s-and-techer",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"payments",
+								"1",
+								"approve"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "approve by admin",
+							"originalRequest": {
+								"method": "PATCH",
+								"header": [],
+								"url": {
+									"raw": "https://student-s-and-techer.vercel.app/payments/1/approve",
+									"protocol": "https",
+									"host": [
+										"student-s-and-techer",
+										"vercel",
+										"app"
+									],
+									"path": [
+										"payments",
+										"1",
+										"approve"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Access-Control-Allow-Credentials",
+									"value": "true"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "public, max-age=0, must-revalidate"
+								},
+								{
+									"key": "Content-Length",
+									"value": "669"
+								},
+								{
+									"key": "Content-Security-Policy",
+									"value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Cross-Origin-Opener-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Cross-Origin-Resource-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Date",
+									"value": "Thu, 11 Sep 2025 07:17:52 GMT"
+								},
+								{
+									"key": "Etag",
+									"value": "W/\"29d-+Q4jvaf5Jt4jAGSnMsdf9cApE6M\""
+								},
+								{
+									"key": "Origin-Agent-Cluster",
+									"value": "?1"
+								},
+								{
+									"key": "Referrer-Policy",
+									"value": "no-referrer"
+								},
+								{
+									"key": "Server",
+									"value": "Vercel"
+								},
+								{
+									"key": "Strict-Transport-Security",
+									"value": "max-age=31536000; includeSubDomains"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								},
+								{
+									"key": "X-Content-Type-Options",
+									"value": "nosniff"
+								},
+								{
+									"key": "X-Dns-Prefetch-Control",
+									"value": "off"
+								},
+								{
+									"key": "X-Download-Options",
+									"value": "noopen"
+								},
+								{
+									"key": "X-Frame-Options",
+									"value": "SAMEORIGIN"
+								},
+								{
+									"key": "X-Permitted-Cross-Domain-Policies",
+									"value": "none"
+								},
+								{
+									"key": "X-Vercel-Cache",
+									"value": "MISS"
+								},
+								{
+									"key": "X-Vercel-Id",
+									"value": "fra1::iad1::8fx7h-1757575071931-a7e69fc227d8"
+								},
+								{
+									"key": "X-Xss-Protection",
+									"value": "0"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": 1,\n    \"teacher\": {\n        \"id\": \"0e09625a-44cb-4215-b6d4-aadc6161dee9\",\n        \"email\": \"mohaabdallah2002287@gmail.com\",\n        \"password\": \"$2b$10$GD8nJzLgeSbSZ2kIqbtT2u2jEBujL.dAcZfhQF./FguqyHXLKYpHi\",\n        \"name\": \"mohamed\",\n        \"role\": \"admin\",\n        \"whatsappNumber\": \"01014775843\",\n        \"isAccountActive\": false,\n        \"isVerified\": true,\n        \"createdAt\": \"2025-09-08T13:55:20.120Z\",\n        \"updatedAt\": \"2025-09-08T13:55:20.120Z\"\n    },\n    \"teacherId\": \"0e09625a-44cb-4215-b6d4-aadc6161dee9\",\n    \"amount\": \"500.00\",\n    \"receiptScreenshotUrl\": \"https://studtech.s3.eu-west-1.amazonaws.com/ac32d10961fa434ce83b4cbbe2c2a7f1010Screenshot%202025-09-09%20131651.png\",\n    \"status\": \"approved\",\n    \"createdAt\": \"2025-09-11T06:58:45.657Z\",\n    \"updatedAt\": \"2025-09-11T06:58:45.657Z\"\n}"
+						}
+					]
+				},
+				{
+					"name": "reject by admin",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"url": {
+							"raw": "https://student-s-and-techer.vercel.app/payments/1/reject",
+							"protocol": "https",
+							"host": [
+								"student-s-and-techer",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"payments",
+								"1",
+								"reject"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "reject by admin",
+							"originalRequest": {
+								"method": "PATCH",
+								"header": [],
+								"url": {
+									"raw": "https://student-s-and-techer.vercel.app/payments/1/reject",
+									"protocol": "https",
+									"host": [
+										"student-s-and-techer",
+										"vercel",
+										"app"
+									],
+									"path": [
+										"payments",
+										"1",
+										"reject"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Access-Control-Allow-Credentials",
+									"value": "true"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "public, max-age=0, must-revalidate"
+								},
+								{
+									"key": "Content-Length",
+									"value": "669"
+								},
+								{
+									"key": "Content-Security-Policy",
+									"value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Cross-Origin-Opener-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Cross-Origin-Resource-Policy",
+									"value": "same-origin"
+								},
+								{
+									"key": "Date",
+									"value": "Thu, 11 Sep 2025 07:17:33 GMT"
+								},
+								{
+									"key": "Etag",
+									"value": "W/\"29d-gmVk/NXoc1h0Co90/QGMMnbOHS8\""
+								},
+								{
+									"key": "Origin-Agent-Cluster",
+									"value": "?1"
+								},
+								{
+									"key": "Referrer-Policy",
+									"value": "no-referrer"
+								},
+								{
+									"key": "Server",
+									"value": "Vercel"
+								},
+								{
+									"key": "Strict-Transport-Security",
+									"value": "max-age=31536000; includeSubDomains"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								},
+								{
+									"key": "X-Content-Type-Options",
+									"value": "nosniff"
+								},
+								{
+									"key": "X-Dns-Prefetch-Control",
+									"value": "off"
+								},
+								{
+									"key": "X-Download-Options",
+									"value": "noopen"
+								},
+								{
+									"key": "X-Frame-Options",
+									"value": "SAMEORIGIN"
+								},
+								{
+									"key": "X-Permitted-Cross-Domain-Policies",
+									"value": "none"
+								},
+								{
+									"key": "X-Vercel-Cache",
+									"value": "MISS"
+								},
+								{
+									"key": "X-Vercel-Id",
+									"value": "fra1::iad1::mfc78-1757575052628-f9b89d4d0926"
+								},
+								{
+									"key": "X-Xss-Protection",
+									"value": "0"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": 1,\n    \"teacher\": {\n        \"id\": \"0e09625a-44cb-4215-b6d4-aadc6161dee9\",\n        \"email\": \"mohaabdallah2002287@gmail.com\",\n        \"password\": \"$2b$10$GD8nJzLgeSbSZ2kIqbtT2u2jEBujL.dAcZfhQF./FguqyHXLKYpHi\",\n        \"name\": \"mohamed\",\n        \"role\": \"admin\",\n        \"whatsappNumber\": \"01014775843\",\n        \"isAccountActive\": false,\n        \"isVerified\": true,\n        \"createdAt\": \"2025-09-08T13:55:20.120Z\",\n        \"updatedAt\": \"2025-09-08T13:55:20.120Z\"\n    },\n    \"teacherId\": \"0e09625a-44cb-4215-b6d4-aadc6161dee9\",\n    \"amount\": \"500.00\",\n    \"receiptScreenshotUrl\": \"https://studtech.s3.eu-west-1.amazonaws.com/ac32d10961fa434ce83b4cbbe2c2a7f1010Screenshot%202025-09-09%20131651.png\",\n    \"status\": \"rejected\",\n    \"createdAt\": \"2025-09-11T06:58:45.657Z\",\n    \"updatedAt\": \"2025-09-11T06:58:45.657Z\"\n}"
+						}
+					]
+				}
+			]
+		}
+	],
+	"auth": {
+		"type": "bearer",
+		"bearer": [
+			{
+				"key": "token",
+				"value": "{{Authorization}}",
+				"type": "string"
+			}
+		]
+	},
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	]
+}

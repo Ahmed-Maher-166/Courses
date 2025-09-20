@@ -1,0 +1,10 @@
+{ 
+  "name": "backend", "version": "1.0.0", "main": "student_tech.postman_collection.js",
+ "scripts": 
+ { "start": "node student_tech.postman_collection.js" },
+  "dependencies": { "express": "^4.21.2" },
+   "keywords": [],
+    "author": "", 
+    "license": "ISC",
+     "description": "" 
+}

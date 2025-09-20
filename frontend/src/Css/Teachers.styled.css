@@ -1,0 +1,21 @@
+.social-btn {
+  font-size: 25px;
+  border-radius: 25px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.websites{
+    position: absolute;
+    top: 10px;
+    left: 15%;
+    visibility: hidden;
+}
+.Teachers{
+    position: relative;
+}
+.Teachers:hover .websites{
+visibility: visible;
+  transform: scale(1.2);
+}
+
+

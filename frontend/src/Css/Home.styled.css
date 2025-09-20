@@ -1,0 +1,11 @@
+.carousel-img {
+  height: 50vh; 
+  object-fit: cover; 
+}
+.carousel-caption {
+  color: yellow !important;
+  font-size: 38px;
+}
+.Features .card{
+  border: none;
+}
